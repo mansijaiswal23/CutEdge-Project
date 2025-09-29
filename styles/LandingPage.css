@@ -1,0 +1,725 @@
+body, html {
+  margin: 0;
+  padding: 0;
+  height: 100%;
+}
+
+.hero {
+  width: 100%;
+  aspect-ratio: 16/10;
+  background: url('../assets/images/Lp1.png') no-repeat center center;
+  background-size: cover;
+  transition: background-image 6s ease-in-out; /* smooth 10s fade */
+  
+}
+
+
+/* For smaller devices (optional fine-tuning) */
+@media (max-width: 768px) {
+  .hero {
+    aspect-ratio: auto;                  /* allow flexible height */
+    min-height: 70vh;                    /* still visible enough */
+  }
+}
+
+
+
+
+.arrow img {
+    width: 50px;   /* adjust this value as needed */
+    height: auto;  /* keeps the aspect ratio */
+    display: block;
+    margin: auto;  /* centers the arrow if needed */
+}
+
+
+/* Our Tech Partners */
+.partners-section {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  width: 1440px;   /* full section width */
+  height: 120px;   /* full section height */
+  margin: 0 auto;
+  box-sizing: border-box;
+}
+
+/* Left: Text */
+.partners-header {
+  width: 278px;
+  height: 78px;
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  margin-left: 80px; /* spacing from left edge */
+}
+
+.partners-header .subtitle {
+  color: red;
+  font-weight: bold;
+  font-size: 30px;
+}
+
+.partners-header .title {
+  font-size: 38px;
+  font-weight: 700;
+}
+
+/* Right: Logos */
+.partners-logos {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  width: 860px;
+  height: 76px;
+  gap: 10px;
+  margin-left: auto; /* pushes it to the right side */
+  margin-left: auto;
+  margin-top: 20px;
+}
+.partners-section {
+  display: flex;
+  align-items: flex-start; /* push content upward */
+  justify-content: flex-start;
+  width: 1440px;
+  height: 120px;
+}
+
+
+.logo-box {
+  flex: 1;
+  height: 100%;
+  border: 1px solid #ccc;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  padding: 6px;
+  box-sizing: border-box;
+}
+
+.logo-box img {
+  max-height: 100%;
+  max-width: 100%;
+  object-fit: contain;
+}
+.horizontal-line {
+  width: 100%;         /* full width */
+  height: 1px;         /* line thickness */
+  background-color: red; /* line color */
+  
+}
+/* Section styling */
+/* .why-choose-us {
+  margin:-50px;
+} */
+
+.container {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  max-width: 1200px;
+  margin: auto;
+  gap: 40px;
+}
+
+/* Image box */
+.image-box img {
+  
+  width: 528px;
+  height:571px;
+  margin-top:60px;
+ 
+}
+
+/* Text content */
+.content-box {
+  width:748px;
+  height:512px;
+  flex: 1;
+}
+
+.subtitle-w
+ {
+  color: #DC2316;
+    
+  font-family: Be Vietnam Pro;
+font-weight: 600;
+font-style: SemiBold;
+font-size: 30px;
+leading-trim: NONE;
+line-height: 100%;
+letter-spacing: 0%;
+vertical-align: middle;
+margin-top:10px
+
+
+}
+
+.title-w {
+  font-size: 40px;
+  position: relative;
+  display: flex;
+  align-items: center; /* vertically center text + line */
+  
+    font-family: "Be Vietnam Pro";
+    margin-top:-15px;
+    
+
+}
+.text{
+  width:528px;
+  height:512px;
+  font-family: Be Vietnam Pro;
+font-weight: 400;
+font-style: Regular;
+font-size: 18px;
+leading-trim: NONE;
+line-height: 28px;
+letter-spacing: 0%;
+
+}
+/* underline effect */
+.underline {
+  display: inline-block;   
+  flex: 1; 
+  width: 599px;
+  height: 4px;
+  background: #DC2316;
+  margin-bottom: -20px;
+}
+
+.content-box p {
+  /* margin-bottom: 15px; */
+  font-size: 16px;
+}
+
+/* Button */
+.learn-more-btn {
+  display: inline-block;
+  padding: 6px 18px;
+  border: 1px solid #333;
+  text-decoration: none;
+  color: #333;
+  
+  transition: 0.3s ease;
+  
+}
+
+.learn-more-btn:hover {
+  background: #333;
+  color: #fff;
+}
+
+/* Responsive */
+@media (max-width: 768px) {
+  .container {
+    flex-direction: column;
+    text-align: center;
+  }
+
+ 
+}
+
+
+.services {
+  max-width: 1300px;           /* keeps layout size */
+  width: calc(100% - 140px);   /* leaves 70px space on each side */
+  margin: 40px auto;           /* 40px top/bottom, auto left/right (centers it) */
+  display: flex;
+  justify-content: space-between;
+  align-items: stretch;
+  gap: 20px;
+  background: #fff;
+  box-sizing: border-box;
+    border: 1px solid grey; 
+      background-color: #F9F9F9;
+
+
+}
+
+
+
+
+
+.services-right {
+  display: flex;
+  flex-direction: row;
+  gap: 20px;
+  height: 600px;    /* match parent */
+
+  justify-content: flex-end;
+  margin-top:12px;
+  padding-right:20px;
+
+}
+
+
+/* Left (Purple Box) */
+.services-left {
+  width: 417px;
+  height: 550px;
+  background: #3f1a78;
+  color: #fff;
+  padding: 40px;
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+}
+
+.services-left h2 {
+  font-size: 28px;
+  margin-bottom: 15px;
+}
+
+.services-left p {
+  margin-bottom: 25px;
+  font-size: 15px;
+  line-height: 1.6;
+}
+
+.services-left .btn {
+  display: inline-block;
+  padding: 12px 22px;
+  background: #fff;
+  color: #3f1a78;
+  font-weight: bold;
+  border-radius: 4px;
+  text-decoration: none;
+}
+
+.services-left .btn:hover {
+  background: #6515f8ff;
+  color: #fff;
+}
+
+/* Right side */
+
+/* Service Card */
+.service-card {
+  width: 398px;
+  height: 398px;
+  background: #f9f9f9;
+  overflow: hidden;
+  box-shadow: 0 2px 8px rgba(0,0,0,0.1);
+  margin-top:112px;
+}
+
+
+.service-card img {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+}
+.bars {
+  display: flex;
+  gap: 10px;  /* spacing between bars */
+  margin-top:-40px;
+}
+.barsw {
+  display: flex;
+  gap: 10px;  /* spacing between bars */
+  margin-top:-40px;
+  margin-left:62px;
+}
+
+.bar {
+  width: 40px;
+  height: 5px;
+  background: #000;
+  border-radius: 10px;
+}
+.barw {
+  width: 40px;
+  height: 5px;
+  background: white;
+  border-radius: 10px;
+  
+}
+
+.bar.red {
+  background: red;
+}
+
+/* Project Section */
+
+
+
+/* Section Styles */
+.projects {
+  width: 1285px;
+  height:550px;
+  margin: 40px auto;
+  padding: 8px;
+  background: #fff;
+  border: 1px solid #ccc; /* Grey outline */
+}
+
+
+/* Project Cards */
+.projects-gallery {
+  display: flex;
+  gap: 20px;
+  justify-content: center;
+  margin-bottom: 20px;
+}
+
+.project-card {
+  border: 1px solid #ccc;
+  padding: 20px;
+  background: #f9f9f9;
+}
+
+.project-card img {
+  width: 250px;
+  height: 250px;
+  object-fit: cover;
+}
+
+.project-card:hover {
+}
+
+/* Button */
+.btn-wrapper {
+  text-align: center;
+}
+
+.view-btn {
+  padding: 10px 20px;
+  border: 1px solid #333;
+  background: transparent;
+  cursor: pointer;
+  font-size: 16px;
+  transition: all 0.3s ease;
+  margin-top:30px;
+}
+
+.view-btn:hover {
+  background: #333;
+  color: #fff;
+}
+
+
+
+
+
+
+
+
+.latest-news{
+   width: 1265px;
+  height:550px;
+  margin: 40px auto;
+  padding: 20px;
+  background: #fff;
+  border: 1px solid #ccc; /* Grey outline */
+}
+
+
+/* Cards Grid */
+.news-cards {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(300px, 1fr));
+  margin:25px;
+  gap: 30px;
+  
+}
+
+/* Single Card */
+.news-card {
+  border: 1px solid #ccc;
+  width:400px;
+  height:470px;
+  overflow: hidden;
+  background: #fff;
+  display: flex;
+  flex-direction: column;
+
+  
+  
+}
+
+.news-card:hover {
+  transform: translateY(-5px);
+  box-shadow: 0 4px 15px rgba(0, 0, 0, 0.1);
+}
+
+/* Card Image */
+.news-image {
+  position: relative;
+  padding: 15px;
+}
+
+.news-image img {
+  width: 380px;
+  height:250px;
+  display: block;
+
+}
+
+.meta {
+  position: absolute;
+  bottom: 10px;
+  left: 10px;
+  background: #fff;
+  padding: 5px 10px;
+  font-size: 0.8rem;
+  border-radius: 3px;
+  display: flex;
+  gap: 15px;
+  box-shadow: 0 2px 6px rgba(0, 0, 0, 0.1);
+}
+
+/* Card Content */
+.news-content {
+  padding: 15px;
+}
+
+.news-content h3 {
+  font-size: 1.2rem;
+  margin-bottom: 10px;
+}
+
+.news-content p {
+  font-size: 0.9rem;
+  margin-bottom: 15px;
+}
+
+
+/* Footer */
+
+.testimonials{
+  margin-top:30px;
+  margin-bottom:80px;
+  
+  
+}
+
+/* Section Title */
+.title-fw {
+  font-size: 40px;
+  position: relative;
+  display: flex;
+  align-items: center; /* vertically center text + line */
+  
+    font-family: "Be Vietnam Pro";
+    margin-top:-15px;
+    color: white;
+    
+
+}
+
+ .highlight {
+  color: white;
+}
+.tcontainer {
+  background: #121212;
+  padding: 60px ;
+  
+}
+.underlinew {
+  display: inline-block;   
+  flex: 1; 
+  width: 599px;
+  height: 4px;
+  background: white;
+  margin-bottom: -20px;
+}
+
+/* Testimonials Cards */
+.testimonial-cards {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(300px, 1fr));
+  gap: 20px;
+}
+
+.testimonial-card {
+  background: #3E3C3D;
+
+  padding: 20px;
+  border-radius: 8px;
+  text-align: left;
+  display: flex;
+  flex-direction: column;
+  gap: 15px;
+}
+.testimonial-card:hover {
+  transform: translateY(-5px);
+  box-shadow: 0 4px 15px rgba(0,0,0,0.3);
+}
+
+
+
+.testimonial-card p {
+  font-family: Plus Jakarta Sans;
+font-weight: 400;
+font-size: 16px;
+leading-trim: NONE;
+line-height: 24px;
+letter-spacing: 0%;
+
+}
+
+/* Profile */
+.profile {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+}
+.profile img {
+  width: 50px;
+  height: 50px;
+  border-radius: 50%;
+}
+.profile-info h4 {
+  margin: 0;
+  font-size: 1rem;
+  font-weight: bold;
+}
+.profile-info span {
+  font-size: 0.8rem;
+  color: #ccc;
+}
+
+/* Footer */
+.footer {
+  background: #000;
+  padding: 40px 0 20px;
+  color: #fff;
+}
+
+.footer-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(200px, 1fr));
+  gap: 30px;
+}
+
+.footer-contact p {
+  font-size: 0.9rem;
+  margin: 5px 0;
+}
+
+.footer-links h4 {
+  margin-bottom: 10px;
+}
+.footer-links ul {
+  list-style: none;
+  padding: 0;
+}
+.footer-links li {
+  margin: 6px 0;
+}
+.footer-links a {
+  text-decoration: none;
+  color: #fff;
+  font-size: 0.9rem;
+}
+.footer-links a:hover {
+  text-decoration: underline;
+}
+
+.footer-social h4 {
+  margin-bottom: 10px;
+}
+.social-icons {
+  display: flex;
+  gap: 10px;
+}
+.social-icons img {
+  width: 30px;
+  height: 30px;
+  filter: brightness(0) invert(1);
+}
+
+
+/* Footer Bottom */
+.footer-bottom {
+  text-align: center;
+  font-size: 0.8rem;
+  margin-top: 20px;
+  padding-top: 10px;
+  border-top: 1px solid #333;
+}
+
+
+
+/* ✅ Responsive Overrides – add at the very bottom of your CSS */
+
+/* Tablets (<= 992px) */
+@media (max-width: 992px) {
+  .partners-section,
+  .projects,
+  .latest-news,
+  .services,
+  .container,
+  .tcontainer {
+    width: 100% !important;       /* stretch to fit */
+    flex-direction: column !important; 
+    padding: 20px !important;
+    height: auto !important;      /* let it grow naturally */
+  }
+  .hero,
+  .partners-logos,
+  .services-right,
+  .projects-gallery,
+  .news-cards,
+  .testimonial-cards {
+    flex-wrap: wrap !important;   /* wrap children */
+    justify-content: center !important;
+  }
+
+  .logo-box,
+  .service-card,
+  .project-card,
+  .news-card,
+  .testimonial-card,
+  .image-box img,
+  .content-box,
+  .text {
+    width: 100% !important; 
+    height: auto !important; 
+  }
+
+  .services-left {
+    width: 100% !important;
+    height: auto !important;
+    padding: 20px !important;
+  }
+
+  .services-right {
+    margin-top: 20px !important;
+  }
+
+  .image-box img {
+    max-width: 100%;
+    height: auto !important;
+    margin: 0 auto !important;
+  }
+}
+
+/* Mobiles (<= 600px) */
+@media (max-width: 600px) {
+  .title-w,
+  .subtitle-w {
+    font-size: 24px !important;
+  }
+
+  .services-left h2 {
+    font-size: 22px !important;
+  }
+
+  .learn-more-btn,
+  .btn,
+  .view-btn {
+    padding: 8px 14px !important;
+    font-size: 14px !important;
+  }
+
+  .arrow img {
+    width: 30px !important; /* shrink arrows */
+  }
+
+  .underline,
+  .underlinew {
+    width: 100% !important;
+  }
+}
